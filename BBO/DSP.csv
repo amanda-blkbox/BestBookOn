@@ -1,0 +1,101 @@
+Rank,Title,Authors,Publisher,Appearances,Score
+1,Discrete-Time Signal Processing,Alan V Oppenheim,Pearson / Merrill Prentice Hall,867,82
+2,"Digital Signal Processing: Principles, Algorithms, and Applications",John G Proakis,,820,77
+3,Digital Signal Processing: A Computer-Based Approach,Sanjit Kumar Mitra,McGraw-Hill,608,55
+4,Understanding Digital Signal Processing,Richard G Lyons,,239,22
+5,Digital Signal Processing: A Practical Approach,Emmanuel C Ifeachor,,199,28
+6,Signals and Systems,Alan V Oppenheim,Pearson / Merrill Prentice Hall,162,82
+7,The Scientist and Engineer's Guide to Digital Signal Processing,Steven W Smith,California Technical Publishing,145,22
+8,Digital Image Processing,R C Gonzales,,131,98
+9,Statistical Digital Signal Processing and Modeling,M H Hayes,Wiley,114,18
+10,Digital Signal Processing Using MATLAB,"Vinay K Ingle, J G Proakis",,104,13
+11,Digital Signal Processing,Schafer Oppenheim,,99,18
+12,Signal Processing First,"James H McClellan, Ronald Schafer, Mark A Yoder",Pearson / Merrill Prentice Hall,93,16
+13,A Course in Digital Signal Processing,B Porat,Wiley,93,9
+14,DSP First,James H McClellan,Pearson,91,15
+15,Digital Signal Processing: Fundamentals and Applications,Li Tan,,82,7
+16,Digital Signal Processing: A Practical Guide for Engineers and Scientists: A Practical Guide for Engineers and Scientists,Steven W Smith,,79,11
+17,Applied Digital Signal Processing: Theory and Practice,"Dimitris K Manolakis, Vinay K Ingle",Cambridge University Press,72,8
+18,Linear Systems and Signals,B P Lathi,Oxford University Press,69,32
+19,Adaptive Filter Theory,Simon S Haykin,Pearson / Merrill Prentice Hall,63,26
+20,Digital Signal and Image Processing,Tamal Bose,Wiley,62,8
+21,Digital Signal Processing,Bernard Mulgrew,Palgrave Macmillan,61,10
+22,"Probability, Random Variables, and Stochastic Processes",Athanasios Papoulis,McGraw-Hill,60,67
+23,The Digital Signal Processing Handbook,Vijay K Madisetti,,59,4
+24,Signal Processing for Communications,"Paolo Prandoni, Martin Vetterli",,54,12
+25,Digital Processing of Signals: Theory and Practice,Maurice Bellanger,Wiley,52,3
+26,VLSI Digital Signal Processing Systems: Design and Implementation,Keshab K Parhi,Wiley,48,6
+27,A Wavelet Tour of Signal Processing: The Sparse Way,S G Mallat,,46,21
+28,Managing Multimedia: Technical Issues,"Andy Finney, Elaine England","Addison-Wesley Longman Publishing Company, . eBooks",46,9
+29,Fundamentals of Digital Signal Processing,Joyce Van De Vegte,Pearson / Merrill Prentice Hall,46,3
+30,Digital Signal Processing in Telecommunications,Kishan Shenoi,Pearson / Merrill Prentice Hall,46,3
+31,Real-Time Digital Signal Processing,Sen M Kuo,Wiley,45,5
+32,Fundamentals of Signals and Systems Using the Web and MATLAB: Using the Web and MATLAB,"Edward W Kamen, B S Heck",Pearson / Merrill Prentice Hall,42,14
+33,Advanced Digital Signal Processing and Noise Reduction,Saeed V Vaseghi,Wiley,40,5
+34,Fundamentals of Digital Signal Processing,Lonnie C Ludeman,,39,2
+35,Digital Communications,John G Proakis,McGraw-Hill,38,80
+36,"Digital Signal Filtering, Analysis and Restoration",Jiri Jan,Institution of Engineering and Technology,38,9
+37,Introduction to Signal Processing,S J Orfanidis,Pearson / Merrill Prentice Hall,38,6
+38,"Digital Signal Processors: Architectures, Implementations, and Applications","Sen M Kuo, WoonSeng S Gan",Pearson / Merrill Prentice Hall,36,4
+39,Digital Signal Processing Laboratory Using MATLAB,Sushmita Mitra,,36,2
+40,Wavelets and Subband Coding,Martin Vetterli,Pearson / Merrill Prentice Hall,35,10
+41,Real-Time Digital Signal Processing From MATLAB to C With the TMS320C6x DSPs,"Thad Welch, Cameron Wright, Michael G Morrow",,34,3
+42,Digital Signal Processing,Thomas J Cavicchi,,34,2
+43,Two-Dimensional Signal and Image Processing,Jae S Lim,Pearson / Merrill Prentice Hall,33,10
+44,Digital Signal Processing With Examples in MATLAB,Samuel D Stearns,,33,7
+45,Digital Filters and Signal Processing: With MATLAB Exercises,Leland B Jackson,,32,4
+46,Advanced Digital Signal Processing: Theory and Applications,Glenn Zelniker,Marcel Dekker,32,2
+47,Discrete Systems Laboratory Using MATLAB,Martin Schetzen,Brooks / Cole,32,2
+48,Feedback Control of Dynamic Systems,Gene F Franklin,,31,94
+49,Multirate Systems and Filter Banks,P P Vaidyanathan,Pearson / Merrill Prentice Hall,30,11
+50,Real-Time Digital Signal Processing Based on the TMS320C6000,Nasser Kehtarnavaz,,28,2
+51,Fundamentals of Statistical Signal Processing,Steven Kay,,27,44
+52,The Augmented Reality Handbook - Everything You Need to Know About Augmented Reality,"Kent, James",,27,5
+53,Digital Signal Processing: A Computer Science Perspective,Jonathan Stein,Wiley,27,4
+54,"The DSP Handbook: Algorithms, Applications, and Design Techniques","Andrew Bateman, Iain PatersonStephens",Pearson / Merrill Prentice Hall,27,3
+55,Student Manual for Digital Signal Processing With MATLAB,John G Proakis,Pearson / Merrill Prentice Hall,27,1
+56,Digital Signal Processing: System Analysis and Design,Paulo Sergio Ramirez Diniz,Cambridge University Press,26,4
+57,Advanced Topics in Signal Processing,"Jae S Lim, Alan V Oppenheim",Pearson / Merrill Prentice Hall,26,2
+58,Spatial Augmented Reality: Merging Real and Virtual Worlds,"Oliver Bimber, Ramesh Raskar",,25,7
+59,Digital Signal Processing,Andreas Antoniou,McGraw-Hill,25,3
+60,Digital Signal Processing and Applications,Dag Stranneby,,25,2
+61,"Digital Signal Processing - A MATLAB-Based Tutorial Approach (Industrial Control, Computers and Communications) (Industrial Control, Computers and Communications)",John Leis,Taylor & Francis,25,1
+62,Digital Coding of Waveforms: Principles and Applications to Speech and Video,Nuggehally S Jayant,,24,5
+63,Mathematical Methods and Algorithms for Signal Processing,Todd K Moon,Pearson / Merrill Prentice Hall,23,10
+64,Software Receiver Design: Build Your Own Digital Communication System in Five Easy Steps,"C R Johnson, William A Sethares, Andrew G Klein",Cambridge University Press,23,4
+65,DSP Applications Using C and the TMS320C6x DSK,Rulph Chassaing,Wiley,23,3
+66,Analogue and Digital Signal Processing and Coding,P M Grant,,23,2
+67,Introduction to Spectral Analysis,Petre Stoica,Pearson / Merrill Prentice Hall,22,5
+68,Foundations of Signal Processing,"Martin Vetterli, Jelena Kovacevic, Vivek K Goyal",Cambridge University Press,21,6
+69,Introduction to Digital Signal Processing,Robert Meddins,,21,3
+70,Wavelets and Filter Banks,"Gilbert Strang, Truong Q Nguyen",Wellesley-Cambridge Press,20,11
+71,Practical Image and Video Processing Using MATLAB,Oge Marques,,20,4
+72,First Principles of Discrete Systems and Digital Signal Processing,"Robert D Strum, Donald E Kirk",Pearson / Addison Wesley,20,2
+73,Matlab: An Introduction With Applications,Amos Gilat,Wiley,19,44
+74,Introduction to Digital Signal Processing and Filter Design,B A Shenoi,,19,2
+75,Fundamentals of Digital Image Processing,Anil K Jain,Pearson / Merrill Prentice Hall,18,34
+76,Digital and Analog Communication Systems,Leon W Couch,,18,25
+77,Computer Architecture: A Quantitative Approach,John Hennessey,,17,95
+78,Digital Communications: Fundamentals and Applications,Bernard Sklar,Pearson / Merrill Prentice Hall,17,52
+79,The Computer Music Tutorial,Curtis Roads,MIT Press,17,52
+80,Embedded Systems Architecture: A Comprehensive Guide for Engineers and Programmers,Tammy Noergaard,,17,10
+81,Wprowadzenie Do Cyfrowego Przetwarzania Sygnałów,Richard G Lyons,Wydawnictwa Komunikacji i Łączności,17,10
+82,Adaptive Signal Processing,Bernard Widrow,Pearson / Merrill Prentice Hall,17,5
+83,Digital Design: Principles and Practices,John F Wakerly,Pearson / Merrill Prentice Hall,16,65
+84,Probability and Stochastic Processes: A Friendly Introduction for Electrical and Computer Engineers,Roy D Yates,Wiley,16,30
+85,"Signals, Systems, and Transforms",Charles L Phillips,Pearson / Merrill Prentice Hall,16,19
+86,Modern Spectral Estimation: Theory and Application,Steven M Kay,,16,5
+87,Signals and Systems: An Introduction,L Balmer,Pearson / Merrill Prentice Hall,16,4
+88,Analog and Digital Signal Processing,Ashok Ambardar,,16,4
+89,Probability and Computing: An Introduction to Randomized Algorithms and Probabilistic Analysis,"Michael Mitzenmacher, Eli Upfal",Cambridge University Press,15,43
+90,Digital Video Processing,A Murat Tekalp,,15,7
+91,Computer Explorations in Signals and Systems Using MATLAB,John R Buck,Pearson / Merrill Prentice Hall,15,6
+92,Electronic Music and Sound Design,"Alessandro Cipriani, Maurizio Giri",Contemponet,14,16
+93,Introductory Digital Signal Processing With Computer Applications,Paul A Lynn,Wiley,14,3
+94,MATLAB for Engineers,Holly Moore,,13,29
+95,Understanding GPS: Principles and Applications,Elliott D Kaplan,Artech House,13,13
+96,Teoria Dei Segnali,Marco Luise,McGraw-Hill,13,9
+97,"Medical Image Processing, Reconstruction, and Restoration: Concepts and Methods",JiUri Jan,,13,9
+98,Digital Signal Processing Using MATLAB for Students and Researchers,John Leis,Wiley,13,2
+99,Computer-Based Exercises for Signal Processing Using MATLAB,C S Burrus,Pearson / Merrill Prentice Hall,13,2
+100,Signal Processing and Linear Systems,Lathi,,12,11

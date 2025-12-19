@@ -1,0 +1,11 @@
+BestBookOn is a website that has knowledge about the best books and references on topics, so humans can choose the books that give them an accredited univesity education and lets them speak the langauge of experts in fields
+
+Our database of books is created by scraping the internet for syllabus from varios types of univesities and training programs - the connection to the univesity is a reference, and the pedegri and perspective of that univesity or school or community on the topic is considered.
+
+Our users come to the website and find a search bar, where they complete the sentence "best book on..." [] for someone who []
+
+and then a list of books is provided with detailed text descriptions and rationale of why its recommended.
+
+Amazon affiliate links are provided for each book so users can easily purchase them if they choose to.
+
+Backend is human readable and written in accordance with google style guides. 

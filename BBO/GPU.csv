@@ -1,0 +1,101 @@
+Rank,Title,Authors,Publisher,Appearances,Score
+1,Programming Massively Parallel Processors: A Hands-on Approach,WenMei W Hwu,Elsevier / Morgan Kaufmann Publishers,173,39
+2,Computer Architecture: A Quantitative Approach,John Hennessey,,123,95
+3,CUDA by Example: An Introduction to General-Purpose GPU Programming,Jason Sanders,,62,13
+4,Patterns for Parallel Programming,"Timothy G Mattson, Beverly A Sanders, Berna L Massingill",,38,15
+5,An Introduction to Parallel Programming,Peter S Pacheco,Elsevier / Morgan Kaufmann Publishers,33,29
+6,Computer Organization and Design: The Hardware/Software Interface,David A Patterson,,32,97
+7,Computer Graphics: Principles and Practice,James D Foley,,26,78
+8,Fundamentals of Computer Graphics,Peter Shirley,,25,63
+9,OpenGL Programming Guide,Dave Shreiner,Pearson / Addison Wesley,24,37
+10,Microprocessor Architecture: From Simple Pipelines to Chip Multiprocessors,JeanLoup Baer,Cambridge University Press,24,6
+11,Parallel Computer Architecture: A Hardware/Software Approach,David E Culler,Elsevier / Morgan Kaufmann Publishers,22,25
+12,"Techniques and Standards for Image, Video, and Audio Coding",K Ramamohan Rao,Pearson / Merrill Prentice Hall,21,5
+13,CUDA for Engineers: An Introduction to High-Performance Parallel Computing,Duane Storti,CreateSpace Independent Publishing Platform,21,2
+14,Parallel Programming With MPI,Peter S Pacheco,,20,16
+15,Intel Xeon Phi Coprocessor High Performance Programming,Jim Jeffers,,20,2
+16,"DirectX, RDX, RSX, and MMX Technology: A Jumpstart Guide to High Performance APIs","Rohan Coelho, Maher Hawash",,20,1
+17,The Art of Multiprocessor Programming,Maurice Herlihy,,17,53
+18,Designing and Building Parallel Programs: Concepts and Tools for Parallel Software Engineering,Ian Foster,Pearson / Addison Wesley,17,26
+19,Interactive Computer Graphics,Edward Angel,,16,63
+20,Multimedia and Communications Technology,Steve Heath,,16,3
+21,Physically Based Rendering: From Theory to Implementation,Matt Pharr,Elsevier / Morgan Kaufmann Publishers,15,24
+22,Computer Animation: Algorithms and Techniques,Rick Parent,Elsevier / Morgan Kaufmann Publishers,15,23
+23,"OpenGL Programming Guide: The Official Guide to Learning OpenGL, Version 4.5 With SPIR-V","John Kessenich, Graham Sellers, Dave Shreiner",,15,5
+24,"Video Compression and Communications: From Basics to H.261, H.263, H.264, MPEG4 for DVB and HSDPA-style Adaptive Turbo-Transceivers","Lajos Hanzo, Peter Cherriman, Jurgen Streit",,15,3
+25,Multiprocessor Systems-on-Chips,A Jerraya,Elsevier / Morgan Kaufmann Publishers,15,2
+26,Multicore Processors and Systems,"Stephen W Keckler, Kunle Olukotun, H Peter Hofstee",,15,1
+27,Learn Vertex and Pixel Shader Programming With Directx 9,James Leiterman,,15,1
+28,"Rendering, Visualization, and Rasterization Hardware",Arie Kaufman,Springer Publishing,15,1
+29,"Compilers: Principles, Techniques, and Tools",Alfred V Aho,,14,89
+30,Heterogeneous Computing With OpenCL,Benedict Gaster,,13,4
+31,"GPU Gems: Programming Techniques, Tips, and Tricks for Real-Time Graphics",Randima Fernando,,13,4
+32,Computer Systems,Randal E Bryant,,12,77
+33,CUDA Programming: A Developer's Guide to Parallel Computing With GPUs,Shane Cook,Elsevier Science & Technology Books,12,3
+34,Deep Learning,Ian Good Fellow,MIT Press,11,97
+35,Computer Graphics With OpenGL,Hearn Baker,Pearson / Merrill Prentice Hall,11,34
+36,MATLAB Guide,D J Higham,Society for Industrial and Applied Mathematics,11,32
+37,Organizacion Y Arquitectura De Computadores,William Stallings,Pearson / Merrill Prentice Hall,11,5
+38,OpenGL(R) Shading Language,Randi J Rost,,11,1
+39,Real-Time Shader Programming: Covering DirectX 9.0,Ron Fosner,,11,1
+40,Advanced Lighting and Materials With Shaders,Kelly Dempski,Wordware Publishing,11,1
+41,Parallel Programming in C With MPI and OpenMP,Michael J Quinn,McGraw-Hill,10,26
+42,Parallel Programming,"Thomas Rauber, Gudula Runger",Springer Publishing,10,12
+43,Computer Architecture: A Quantitative Approach,David A Patterson,Elsevier / Morgan Kaufmann Publishers,9,18
+44,An Introduction to Parallel Algorithms,Joseph F JaJa,Pearson / Addison Wesley,9,13
+45,Vulkan Programming Guide,"Graham Sellers, John Kessenich",,9,1
+46,Computer Vision: Algorithms and Applications,Richard Szeliski,,8,88
+47,Introduction to High Performance Computing for Scientists and Engineers,Georg Hager,,8,14
+48,"Computer Vision: Models, Learning, and Inference",Simon J D Prince,Cambridge University Press,8,13
+49,OpenGL Shading Language,Randi J Rost,Pearson / Addison Wesley,8,8
+50,Feature Extraction and Image Processing for Computer Vision,Mark Nixon,,8,5
+51,OpenACC for Programmers,"Sunita Chandrasekaran, Guido Juckeland",Pearson,8,1
+52,Effective Java: Programming Language Guide,Joshua Bloch,,7,39
+53,Computer Graphics: Principles and Practice,John F Hughes,Pearson / Addison Wesley,7,34
+54,Real-Time Rendering,Tomas AkenineMoller,,7,25
+55,OpenGL Superbible: Comprehensive Tutorial and Reference,Richard S Wright,,7,23
+56,Datenbanksysteme: Eine Einführung,Alfons Kemper,,7,11
+57,Advanced Global Illumination,Philip Dutre,,7,10
+58,Mathematics for Computer Graphics,John Vince,,7,6
+59,Writing Scientific Software: A Guide for Good Style,"Suely Oliveira, David E Stewart",Cambridge University Press,7,4
+60,The Animator's Survival Kit,Richard E Williams,Faber & Faber,6,88
+61,Programming Language Pragmatics,Michael Lee Scott,,6,48
+62,Mathematics for 3D Game Programming and Computer Graphics,Eric Lengyel,,6,21
+63,C++ Concurrency in Action: Practical Multithreading,Anthony Williams,,6,8
+64,Radiosity and Realistic Image Synthesis,Michael F Cohen,,6,6
+65,The Art of Concurrency,Clay P Breshears,,6,2
+66,Principles of Parallel Programming,Yun Calvin Lin,,5,28
+67,Mastering MATLAB: A Comprehensive Tutorial and Reference,Duane C Hanselman,,5,22
+68,"Advanced Computer Architecture: Parallelism, Scalability, Programmability",Kai Hwang,,5,11
+69,Modern Processor Design: Fundamentals of Superscalar Processors,John P Shen,,5,11
+70,Optimizing Compilers for Modern Architectures: A Dependence-Based Approach,Allen,Elsevier / Morgan Kaufmann Publishers,5,8
+71,Structured Parallel Programming,"Michael McCool, James Reinders, Arch Robison",Elsevier Science & Technology Books,5,7
+72,Multicore and GPU Programming: An Integrated Approach,Gerassimos Barlas,Elsevier Science & Technology Books,5,4
+73,Sourcebook of Parallel Computing,J J Dongarra,Elsevier / Morgan Kaufmann Publishers,5,3
+74,Synthesis of Parallel Algorithms,John H Reif,,5,3
+75,Parallele Programmierung,"Thomas Rauber, Gudula Runger",,5,2
+76,Parallele Numerische Verfahren,"Gotz Alefeld, Ingrid Lenhardt, Holger Obermaier",Springer Publishing,5,1
+77,Paralleles Rechnen,Josef Schule,,5,1
+78,Parallel MATLAB for Multicore and Multinode Computers,Jeremy Kepner,,5,1
+79,Parallele Numerik,Hartmut Schwandt,Vieweg+Teubner Verlag,5,1
+80,Paralleles Rechnen,Walter Huber,,5,1
+81,Numerical Recipes: The Art of Scientific Computing,S A Teukolsky,Cambridge University Press,4,65
+82,3D Computer Graphics,Alan H Watt,Pearson / Addison Wesley,4,43
+83,Deep Learning With Python,Francois Chollet,,4,34
+84,Engineering a Compiler,Keith D Cooper,Elsevier / Morgan Kaufmann Publishers,4,32
+85,Parallel Programming: Techniques and Applications Using Networked Workstations and Parallel Computers,Barry Wilkinson,,4,23
+86,Using MPI,William Gropp,MIT Press,4,20
+87,Learning Spark,Holden Karau,O'Reilly Media,4,18
+88,OpenGL Programming Guide,Mason Woo,Pearson / Addison Wesley,4,17
+89,Introduction to High Performance Scientific Computing,Victor Eijkhout,Lulu.com,4,11
+90,Principles and Practices of Interconnection Networks,"William James Dally, Brian Patrick Towles",Elsevier / Morgan Kaufmann Publishers,4,7
+91,C in a Nutshell,Peter Prinz,O'Reilly Media,4,6
+92,"The C Book, Featuring the Draft ANSI C Standard",Mike Banahan,Pearson / Addison Wesley,4,4
+93,Interconnection Networks: An Engineering Approach,Jose Duato,,4,3
+94,Digital Signal Processing,Andreas Antoniou,McGraw-Hill,4,3
+95,An Efficient Algorithm for Exploiting Multiple Arithmetic Units,R M Tomasulo,IBM Journal of Research and Development,4,2
+96,OpenCL Programming Guide,Aaftab Munshi,Pearson / Addison Wesley,4,2
+97,On-Chip Networks,"Natalie Enright Jerger, Tushar Krishna, LiShiuan Peh",,4,2
+98,OpenGL 4.0 Shading Language Cookbook,David Wolff,Packt Publishing eBooks,4,1
+99,TensorFlow for Deep Learning: From Linear Regression to Reinforcement Learning,"Bharath Ramsundar, Reza Bosagh Zadeh",O'Reilly Media,4,1
+100,Outlier Analysis,Charu C Aggarwal,Springer Publishing,4,1

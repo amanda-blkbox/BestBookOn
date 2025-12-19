@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BestBookOn - Find the Best Books on Any Topic</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">📚</span>
+        <span class="logo-text">BestBookOn</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Find the Best Books on Any Topic</h1>
+        <p class="hero-subtitle">
+          Discover books recommended by top universities and training programs worldwide.
+          Learn like the experts do.
+        </p>
+
+        <div class="search-container">
+          <div class="search-form">
+            <div class="search-row">
+              <label for="topic-input" class="search-label">Best book on...</label>
+              <input
+                type="text"
+                id="topic-input"
+                class="search-input"
+                placeholder="e.g., machine learning, microeconomics, organic chemistry"
+                autocomplete="off"
+              >
+            </div>
+            <div class="search-row">
+              <label for="audience-input" class="search-label">for someone who...</label>
+              <input
+                type="text"
+                id="audience-input"
+                class="search-input"
+                placeholder="e.g., is a complete beginner, has a math background, wants practical applications"
+                autocomplete="off"
+              >
+            </div>
+            <button type="button" id="search-button" class="search-button">
+              Find Books
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="results" class="results-section hidden">
+      <div class="results-container">
+        <h2 class="results-heading">Recommended Books</h2>
+        <p class="results-subtitle" id="results-description"></p>
+        <div id="book-results" class="book-grid">
+          <!-- Book cards will be inserted here -->
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="info-section">
+      <div class="info-container">
+        <h2>How It Works</h2>
+        <div class="info-grid">
+          <div class="info-card">
+            <div class="info-icon">🎓</div>
+            <h3>University-Sourced</h3>
+            <p>
+              Our recommendations are curated from syllabi at leading universities
+              and professional training programs around the world.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🔍</div>
+            <h3>Contextual Matching</h3>
+            <p>
+              Tell us your background and goals, and we'll match you with books
+              that fit your specific learning journey.
+            </p>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📖</div>
+            <h3>Expert Perspectives</h3>
+            <p>
+              Each recommendation includes context about why institutions use
+              these books and what perspective they offer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-container">
+        <h2>About BestBookOn</h2>
+        <p>
+          We believe everyone deserves access to the same quality education that
+          top universities provide. By analyzing thousands of syllabi from accredited
+          institutions, we've built a database of the most recommended books across
+          every field of study.
+        </p>
+        <p>
+          Whether you're a self-learner, career changer, or curious mind,
+          BestBookOn helps you speak the language of experts and build genuine expertise.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <p>&copy; 2024 BestBookOn. All rights reserved.</p>
+      <p class="affiliate-disclosure">
+        As an Amazon Associate, we earn from qualifying purchases.
+        This helps support our mission to make quality education accessible to everyone.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/books-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

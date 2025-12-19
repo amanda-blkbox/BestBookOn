@@ -1,0 +1,101 @@
+Rank,Title,Authors,Publisher,Appearances,Score
+1,Microelectronic Circuits,Adel S Sedra,Oxford University Press,1463,94
+2,"Power Electronics: Converters, Applications, and Design",Ned Mohan,Wiley,1439,89
+3,The Art of Electronics: The X-Chapters,"Paul Horowitz, Winfield Hill",Cambridge University Press,1169,91
+4,Digital Fundamentals: A Systems Approach,Thomas L Floyd,,703,70
+5,Fundamentals of Power Electronics,Robert W Erickson,Springer Publishing,534,42
+6,Electrical Engineering: Principles and Applications,Allan R Hambley,,504,67
+7,"Power Electronics: Circuits, Devices, and Applications",Muhammad H Rashid,Pearson / Merrill Prentice Hall,439,43
+8,Electronics: A Systems Approach,Neil Storey,,431,51
+9,"Electronics Fundamentals: Circuits, Devices, and Applications",Thomas L Floyd,,384,55
+10,Electronic Devices,Thomas L Floyd,Pearson / Merrill Prentice Hall,383,57
+11,Analysis and Design of Analog Integrated Circuits,Paul R Gray,Wiley,334,58
+12,Digital Systems: Principles and Applications,Ronald J Tocci,Pearson / Merrill Prentice Hall,333,37
+13,Electronic Devices and Circuit Theory,Robert L Boylestad,Pearson / Merrill Prentice Hall,307,36
+14,Digital Design: Principles and Practices,John F Wakerly,Pearson / Merrill Prentice Hall,248,65
+15,Microelectronics: Digital and Analog Circuits and Systems,Jacob Millman,McGraw-Hill,234,24
+16,Digital Integrated Circuits: A Design Perspective,Jan M Rabaey,Pearson / Merrill Prentice Hall,230,71
+17,Introductory Circuit Analysis,Robert L Boylestad,,228,56
+18,Digital Electronics: A Practical Approach,William Kleitz,Pearson / Merrill Prentice Hall,226,23
+19,Microelectronic Circuit Design,Richard C Jaeger,McGraw-Hill,208,26
+20,Electronic Principles,Albert Paul Malvino,,203,27
+21,Electric Circuits,James William Nilsson,,202,78
+22,Practical Electronics for Inventors,Paul Scherz,McGraw-Hill,197,28
+23,Digital Electronics: Principles and Applications,Roger L Tokheim,,197,16
+24,Physics of Semiconductor Devices,S M Sze,,193,58
+25,"Electrical Machines, Drives, and Power Systems",Theodore Wildi,Pearson / Merrill Prentice Hall,187,62
+26,Circuit Analysis: Theory and Practice,Allan Robbins,Delmar Learning,183,30
+27,Basic Technical Mathematics With Calculus,Allyn J Washington,,179,74
+28,Principles of Power Electronics,John G Kassakian,,171,17
+29,Fundamentals of Microelectronics,Behzad Razavi,Wiley,170,25
+30,Design With Operational Amplifiers and Analog Integrated Circuits,Sergio Franco,McGraw-Hill,167,22
+31,Microelettronica,R C Jaeger,McGraw-Hill,164,12
+32,Solid State Electronic Devices,Ben G Streetman,Pearson / Merrill Prentice Hall,163,48
+33,Power Electronics,Daniel W Hart,McGraw-Hill,159,14
+34,Circuiti Per La Microelettronica,A Sedra,Oxford University Press,150,12
+35,Microwave Engineering,David M Pozar,Wiley,145,80
+36,"Automotive Technology: Principles, Diagnosis, and Service",James D Halderman,,145,77
+37,"Semiconductor Devices, Physics and Technology",S M Sze,Wiley,145,60
+38,Modern Engineering Mathematics,Glyn James,,142,75
+39,Microelectronics: Circuit Analysis and Design,Donald A Neamen,McGraw-Hill,142,16
+40,Digital Design and Computer Architecture,Sarah L Harris,,137,49
+41,Grob's Basic Electronics: Fundamentals of DC and AC Circuits,Mitchel E Schultz,McGraw-Hill,137,19
+42,Elements of Power Electronics,Philip T Krein,Oxford University Press,135,9
+43,Fundamentals of Photonics,Bahaa E A Saleh,,129,89
+44,Mathematics for Engineers: A Modern Interactive Approach,Tony Croft,,127,40
+45,Medical Instrumentation: Application and Design,John G Webster,,126,56
+46,Quantum Electronics,Amnon Yariv,,126,22
+47,Foundations of Electronics,Russell L Meade,Delmar Learning,126,11
+48,Semiconductor Device Fundamentals,Robert F Pierret,,122,22
+49,CMOS Analog Circuit Design,P E Allen,Oxford University Press,121,32
+50,Semiconductor Physics and Devices: Basic Principles,Donald A Neamen,,120,31
+51,Digital Design: With a Introduction to the Verilog HDL,M Morris Mano,,116,59
+52,Logic and Computer Design Fundamentals,M Morris Mano,,115,57
+53,Analog Integrated Circuit Design,David Johns,Wiley,109,26
+54,Modern Recording Techniques,David Miles Huber,,107,86
+55,Modern Electronic Communication,Gary M Miller,Pearson / Merrill Prentice Hall,107,13
+56,Microelectronic Circuits: Analysis and Design,M H Rashid,,107,8
+57,Automotive Technology,M Restoule A Playter,,106,34
+58,Technical Mathematics With Calculus,Paul Calter,,105,25
+59,"Understanding Basic Electronics: A Step-by-Step Guide to Electricity, Electronics and Simple Circuits",Walter Banzhaf,American Radio Relay League,105,5
+60,Principles and Applications of Electrical Engineering,Giorgio Rizzoni,McGraw-Hill,104,32
+61,Electronics: A Top-Down Approach to Computer-Aided Circuit Design,Allan R Hambley,,104,12
+62,Introduction to Digital Logic Design,John P Hayes,,101,10
+63,Fundamentals of Digital Logic With VHDL Design,Stephen D Brown,McGraw-Hill,100,29
+64,Principles of Electric Circuits,Thomas L Floyd,,100,28
+65,Signals and Systems,Alan V Oppenheim,Pearson / Merrill Prentice Hall,98,82
+66,Fundamentals of Logic Design,Charles H Roth,,98,39
+67,Student Manual for the Art of Electronics,"Thomas C Hayes, Paul Horowitz",Cambridge University Press,98,8
+68,RF Microelectronics,Behzad Razavi,Pearson / Merrill Prentice Hall,97,30
+69,Practical Problems in Mathematics for Automotive Technicians,George Moore,Delmar Learning,97,30
+70,The Design of CMOS Radio-Frequency Integrated Circuits,Thomas H Lee,Cambridge University Press,97,20
+71,Electronics,D I Crecraft,,97,6
+72,Power Electronics,B W Williams,,96,5
+73,Radiation Detection and Measurement,Glenn F Knoll,Wiley,95,63
+74,Automotive Technology: A Systems Approach,Jack Erjavec,,93,83
+75,Electronics for Electricians,Stephen L Herman,Delmar Learning,93,7
+76,Mechatronics,W Bolton,Pearson / Merrill Prentice Hall,92,49
+77,Fundamentos De Sistemas Digitales,Thomas L Floyd,,92,10
+78,Design of Analog CMOS Integrated Circuits,Behzad Razavi,McGraw-Hill,91,49
+79,Device Electronics for Integrated Circuits,Richard S Muller,Wiley,90,13
+80,Introduction to Electric Circuits,Richard C Dorf,Wiley,87,37
+81,CMOS VLSI Design: A Circuits and Systems Perspective,Neil H E Weste,Pearson / Addison Wesley,86,53
+82,Introduction to Power Electronics,Daniel W Hart,,86,7
+83,Fundamentals of Electric Circuits,Charles K Alexander,McGraw-Hill,83,76
+84,"Electrónica De Potencia: Circuitos, Dispositivos Y Aplicaciones",Muhammad H Rashid,Pearson / Merrill Prentice Hall,81,8
+85,Building Scientific Apparatus: A Practical Guide to Design and Construction,John H Moore,,79,15
+86,Teach Yourself Electricity and Electronics,Stan Gibilisco,McGraw-Hill,79,9
+87,Power Electronics,Cyril W Lander,McGraw-Hill,79,8
+88,"Digital Signal Processing: Principles, Algorithms, and Applications",John G Proakis,,76,77
+89,Modern Power Electronics and AC Drives,Bimal K Bose,Pearson / Merrill Prentice Hall,72,12
+90,Foundations of Analog and Digital Electronic Circuits,Anant Agarwal,Elsevier Science & Technology Books,70,14
+91,Microwave Transistor Amplifiers: Analysis and Design,Guillermo Gonzalez,Pearson / Merrill Prentice Hall,69,18
+92,"Electronics, Principles and Applications: Principles and Applications",Charles A Schuler,,69,6
+93,Automotive Electricity and Electronics,James D Halderman,,67,10
+94,Cmos,R Jacob Baker,,65,33
+95,Automotive Electricity and Electronics,Barry Hollembeak,Delmar Learning,65,14
+96,Experiments in Electronics Fundamentals and Electric Circuits Fundamentals,David M Buchla,Pearson / Merrill Prentice Hall,64,7
+97,Electronic Circuit Analysis and Design,Donald A Neamen,,63,9
+98,Principles of Electronic Instrumentation,A James Diefenderfer,Elsevier / Saunders College Publishing,63,5
+99,Modern Control Systems,Richard C Dorf,,56,93
+100,Contemporary Logic Design,Randy H Katz,,56,36

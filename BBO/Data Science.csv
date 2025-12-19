@@ -1,0 +1,101 @@
+Rank,Title,Authors,Publisher,Appearances,Score
+1,The Elements of Statistical Learning,Jerome Friedman,Springer Publishing,446,99
+2,An Introduction to Statistical Learning: With Applications in R,"Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani",,408,97
+3,Python for Data Analysis,Wes McKinney,O'Reilly Media,258,72
+4,Qualitative Methods in Business Research,"Paivi Eriksson, Anne Kovalainen",SAGE,232,35
+5,"R for Data Science: Import, Tidy, Transform, Visualize, and Model Data","Hadley Wickham, Garrett Grolemund",O'Reilly Media,212,75
+6,Data Science for Business,"Foster Provost, Tom Fawcett",,203,57
+7,Python Data Science Handbook: Essential Tools for Working With Data,Jake Vanderplas,O'Reilly Media,202,44
+8,Data Science From Scratch: First Principles With Python,Joel Grus,,197,27
+9,Mining of Massive Datasets,"Jure Leskovec, Anand Rajaraman, Jeffrey D Ullman",Cambridge University Press,178,76
+10,Ghost Work: How to Stop Silicon Valley From Building a New Global Underclass,"Mary L Gray, Siddharth Suri",Houghton Mifflin Harcourt,175,14
+11,The Ethnographic Interview,James P Spradley,,159,50
+12,Practical Ethnography: A Guide to Doing Ethnography in the Private Sector,Sam Ladner,,157,16
+13,Doing Data Science,Rachel Schutt,O'Reilly Media,150,21
+14,Participant Observation,James P Spradley,,138,44
+15,Deep Learning,Ian Good Fellow,MIT Press,136,97
+16,The Art of R Programming: Tour of Statistical Software Design,Norman S Matloff,No Starch Press,106,29
+17,R for Data Science,"Garrett Grolemund, Hadley Wickham",,101,34
+18,Introduction to Data Mining,PangNin Tang,,100,84
+19,"Information Theory, Inference and Learning Algorithms",David J C MacKay,Cambridge University Press,92,75
+20,Machine Learning: A Probabilistic Perspective,Kevin P Murphy,MIT Press,87,89
+21,Convex Optimization,"Stephen P Boyd, Lieven Vandenberghe",Cambridge University Press,86,85
+22,R in Action: Data Analysis and Graphics With R,Robert Kabacoff,,82,26
+23,Data Mining,I H Witten,,81,92
+24,Ggplot2: Elegant Graphics for Data Analysis,Hadley Wickham,,77,33
+25,Python Machine Learning,Sebastian Raschka,Packt Publishing eBooks,77,30
+26,Introduction to Machine Learning,Ethem Alpaydin,MIT Press,72,68
+27,Practical Data Science With R,Nina Zumel,,67,9
+28,Pattern Classification,Richard O Duda,Wiley,64,93
+29,Reinforcement Learning: An Introduction,Richard S Sutton,,60,78
+30,Foundations of Data Science,"Avrim Blum, John Hopcroft, Ravindran Kannan",,59,10
+31,Python for Everybody: Exploring Data in Python 3,Severance,,56,19
+32,Think Stats,Allen B Downey,,54,7
+33,Data Manipulation With R,Phil Spector,Springer Publishing,53,13
+34,Modern Mathematical Statistics With Applications,Jay L Devore,,52,19
+35,The Grammar of Graphics,Leland Wilkinson,,52,15
+36,All of Statistics: A Concise Course in Statistical Inference,Larry Wasserman,Springer Publishing,48,59
+37,Machine Learning With R,Brett Lantz,,45,12
+38,Statistical Inference,V K Rohatgi,,41,89
+39,Think Python,Allen B Downey,,41,76
+40,Bayesian Reasoning and Machine Learning,David Barber,Cambridge University Press,40,46
+41,"Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition",Dan Jurafsky,,39,93
+42,Learning Python,Mark Lutz,O'Reilly Media,39,65
+43,Convex Optimization: Algorithms and Complexity,Sebastien Bubeck,,38,10
+44,An Introduction to Data Science,"Jeffrey S Saltz, Jeffrey M Stanton",SAGE,38,4
+45,Introduction to Computation and Programming Using Python,John V Guttag,MIT Press,37,30
+46,Introduction to Information Retrieval,"Christopher D Manning, Prabhakar Raghavan, Hinrich Schutze",Cambridge University Press,35,85
+47,Mathematical Statistics and Data Analysis,John A Rice,,35,63
+48,Hadoop: The Definitive Guide,Tom White,O'Reilly Media,34,49
+49,Introductory Statistics With R,Peter Dalgaard,Springer Publishing,33,56
+50,Statistics,David Freedman,W. W. Norton,33,52
+51,The Signal and the Noise: Why So Many Predictions Fail--but Some Don't,Nate Silver,Penguin Books,32,28
+52,Visualizing Data,Ben Fry,O'Reilly Media,32,12
+53,Storytelling With Data: A Data Visualization Guide for Business Professionals,Cole Nussbaumer,Wiley,31,47
+54,Interactive Data Visualization for the Web,Scott Murray,O'Reilly Media,31,24
+55,The R Book,Michael J Crawley,Wiley,29,59
+56,OpenIntro Statistics,David M Diez,,29,50
+57,Practical Statistics for Data Scientists: 50 Essential Concepts,"Peter Bruce, Andrew Bruce, Peter Gedeck",O'Reilly Media,29,11
+58,Networks: An Introduction,M E J Newman,Oxford University Press,28,72
+59,R Cookbook,Paul Teetor,O'Reilly Media,28,22
+60,An Elementary Introduction to the Wolfram Language,Stephen Wolfram,,28,5
+61,"Networks, Crowds, and Markets: Reasoning About a Highly Connected World","David Easley, Jon Kleinberg",Cambridge University Press,27,81
+62,Data Visualization,Kieran Healy,Princeton University Press,27,25
+63,Fundamentals of Database Systems,Ramez Elmasri,,26,96
+64,Introduction to Probability Models,Sheldon M Ross,Elsevier / Academic Press,26,84
+65,Numerical Optimization,"Jorge Nocedal, Stephen J Wright",Springer Publishing,26,72
+66,The Statistical Sleuth: A Course in Methods of Data Analysis,Fred L Ramsey,,26,19
+67,Advanced R,Hadley Wickham,,26,13
+68,Linear Algebra and Learning From Data,Gilbert,,26,12
+69,Weapons of Math Destruction,Cathy O'Neil,,25,44
+70,Bit by Bit,Matthew Salganik,Princeton University Press,25,17
+71,Database Systems,Atenzi,McGraw-Hill,25,13
+72,Beginning Data Science With R,Manas A A Pathak,Springer Publishing,25,3
+73,Machine Learning: A Guide to Current Research,Thomas Mitchell,,24,92
+74,The Data Science Design Manual,Steven S Skiena,,24,6
+75,Python for Informatics,C Severance,CreateSpace Independent Publishing Platform,24,4
+76,Computer Age Statistical Inference,"Bradley Efron, Trevor Hastie",Cambridge University Press,23,21
+77,"The Truthful Art: Data, Charts, and Maps for Communication",Alberto Cairo,New Riders Publishing,23,19
+78,Introduction to Data Science,"Laura Igual, Santi Segui",Undergraduate topics in computer science,23,7
+79,Data Smart: Using Data Science to Transform Information Into Insight,John W Foreman,Wiley,23,6
+80,Predictive Analytics and Data Mining,"Vijay Kotu, Bala Deshpande",Elsevier Science & Technology Books,23,4
+81,Mostly Harmless Econometrics: An Empiricist's Companion,"Joshua D Angrist, JornSteffen Pischke",,22,94
+82,Introduction to Linear Algebra,Gilbert Strang,,22,72
+83,Foundations of Statistical Natural Language Processing,"Christopher D Manning, Hinrich Schutze",MIT Press,22,72
+84,Natural Language Processing With Python,Steven Bird,O'Reilly Media,22,39
+85,Data Warehouse: Teoria E Pratica Della Progettazione (Seconda Edizione),"Matteo Golfarelli, Stefano Rizzi",McGraw-Hill eBooks,22,8
+86,Practical Data Science Cookbook,"Tony Ojeda, Sean Patrick Murphy, Benjamin Bengfort, Abhijit Dasgupta",Packt Publishing - ebooks Account,22,3
+87,Probability and Statistics for Engineering and the Sciences,Jay L Devore,,21,73
+88,Competing on Analytics: The New Science of Winning,Thomas H Davenport,Harvard Business School Publishing,21,25
+89,Learning Spark,Holden Karau,O'Reilly Media,21,18
+90,Calculus,James Stewart,,20,100
+91,Concrete Mathematics: A Foundation for Computer Science,Ronald Lewis Graham,Pearson / Addison Wesley,20,39
+92,Applied Predictive Modeling,Max Kuhn,Springer Publishing,20,23
+93,R Programming for Data Science,Roger Peng,Lulu.com,20,5
+94,Database Management Systems,Raghu Ramakrishnan,McGraw-Hill,19,89
+95,Introduction to Probability,"Dimitri Bertsekas, Yannis Nikolaos Tsitsiklis",Athena Scientific,19,44
+96,A Modern Introduction to Probability and Statistics: Understanding Why and How,Frederik MIChel Dekking Cornelis Kraaikamp,Springer Publishing,19,20
+97,Python Data Analytics,Fabio Nelli,Apress,19,6
+98,Mining the Social Web,Matthew A Russell,,18,16
+99,Information Visualization: Perception for Design,Colin Ware,,17,44
+100,Sparse and Redundant Representations: From Theory to Applications in Signal and Image Processing,M Elad,Springer Publishing,17,4

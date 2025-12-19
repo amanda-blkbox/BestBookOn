@@ -1,0 +1,101 @@
+Rank,Title,Authors,Publisher,Appearances,Score
+1,The Elements of Statistical Learning,Jerome Friedman,Springer Publishing,2449,99
+2,Machine Learning: A Guide to Current Research,Thomas Mitchell,,1873,92
+3,Machine Learning: A Probabilistic Perspective,Kevin P Murphy,MIT Press,1317,89
+4,Pattern Classification,Richard O Duda,Wiley,1096,93
+5,Deep Learning,Ian Good Fellow,MIT Press,1010,97
+6,An Introduction to Statistical Learning: With Applications in R,"Gareth James, Daniela Witten, Trevor Hastie, Robert Tibshirani",,946,97
+7,Introduction to Machine Learning,Ethem Alpaydin,MIT Press,805,68
+8,Data Mining,I H Witten,,715,92
+9,"Information Theory, Inference and Learning Algorithms",David J C MacKay,Cambridge University Press,643,75
+10,Convex Optimization,"Stephen P Boyd, Lieven Vandenberghe",Cambridge University Press,518,85
+11,Bayesian Reasoning and Machine Learning,David Barber,Cambridge University Press,485,46
+12,Reinforcement Learning: An Introduction,Richard S Sutton,,446,78
+13,"Speech and Language Processing: An Introduction to Natural Language Processing, Computational Linguistics, and Speech Recognition",Dan Jurafsky,,406,93
+14,Introduction to Data Mining,PangNin Tang,,335,84
+15,Mining of Massive Datasets,"Jure Leskovec, Anand Rajaraman, Jeffrey D Ullman",Cambridge University Press,317,76
+16,Machine Learning: The Art and Science of Algorithms That Make Sense of Data,Peter Flach,Cambridge University Press,313,22
+17,Probabilistic Graphical Models: Principles and Techniques,"Daphne Koller, Nir Friedman",MIT Press,285,37
+18,Neural Networks for Pattern Recognition,Christopher M Bishop,,240,37
+19,Neural Networks: A Comprehensive Foundation,Simon S Haykin,,218,66
+20,Foundations of Statistical Natural Language Processing,"Christopher D Manning, Hinrich Schutze",MIT Press,181,72
+21,Foundations of Machine Learning,"Mehryar Mohri, Afshin Rostamizadeh, Ameet Talwalkar",MIT Press,177,18
+22,Python Machine Learning,Sebastian Raschka,Packt Publishing eBooks,173,30
+23,An Introduction to Computational Learning Theory,"Michael Kearns, Umesh Vazirani",MIT Press,154,11
+24,Introduction to Information Retrieval,"Christopher D Manning, Prabhakar Raghavan, Hinrich Schutze",Cambridge University Press,151,85
+25,Artificial Intelligence: Structures and Strategies for Complex Problem Solving,George F Luger,,150,46
+26,Machine Learning: An Algorithmic Perspective,Stephen Marsland,,150,32
+27,All of Statistics: A Concise Course in Statistical Inference,Larry Wasserman,Springer Publishing,148,59
+28,Python for Data Analysis,Wes McKinney,O'Reilly Media,141,72
+29,An Introduction to Support Vector Machines: And Other Kernel-Based Learning Methods,"Nello Cristianini, John ShaweTaylor",Cambridge University Press,128,10
+30,Computer Vision,"David Forsyth, Philip H S Torr, Andrew Zisserman",,123,83
+31,Computer Vision: Algorithms and Applications,Richard Szeliski,,121,88
+32,Artificial Intelligence: Instructor's Manual,Patrick Henry Winston,Pearson / Addison Wesley,117,24
+33,Data Science for Business,"Foster Provost, Tom Fawcett",,112,57
+34,Pattern Recognition,Sergios Theodoridis,Elsevier / Academic Press,112,29
+35,A Probabilistic Theory of Pattern Recognition,Luc Devroye,,112,15
+36,Statistical Learning Theory,Vladimir Naumovich Vapnik,Wiley,108,12
+37,Deep Learning With Python,Francois Chollet,,106,34
+38,Convex Optimization: Algorithms and Complexity,Sebastien Bubeck,,102,10
+39,Data Mining,Charu C Aggarwal,Springer Publishing,92,23
+40,Biological Sequence Analysis,"Richard Durbin, Sean R Eddy, Anders Krogh, Graeme Mitchison",Cambridge University Press,88,64
+41,"Learning With Kernels: Support Vector Machines, Regularization, Optimization, and Beyond",Bernhard Scholkopf,MIT Press,87,9
+42,A First Course in Machine Learning,Simon Rogers,,87,9
+43,"R for Data Science: Import, Tidy, Transform, Visualize, and Model Data","Hadley Wickham, Garrett Grolemund",O'Reilly Media,85,75
+44,Gaussian Processes for Machine Learning,"Carl Edward Rasmussen, Christopher K I Williams",MIT Press,83,14
+45,An Introduction to Bioinformatics Algorithms,Neil J Jones,MIT Press,80,40
+46,Artificial Intelligence,Elaine A Rich,,80,21
+47,"Hands-on Machine Learning With Scikit-Learn, Keras, and TensorFlow",Aurelien G Eron,O'Reilly Media,78,29
+48,Digital Image Processing,R C Gonzales,,77,98
+49,Numerical Optimization,"Jorge Nocedal, Stephen J Wright",Springer Publishing,77,72
+50,Applied Predictive Modeling,Max Kuhn,Springer Publishing,76,23
+51,Randomized Algorithms,"Rajeev Motwani, Prabhakar Raghavan",,72,53
+52,Data Science From Scratch: First Principles With Python,Joel Grus,,72,27
+53,Hadoop: The Definitive Guide,Tom White,O'Reilly Media,68,49
+54,Python Data Science Handbook: Essential Tools for Working With Data,Jake Vanderplas,O'Reilly Media,68,44
+55,Essentials of Artificial Intelligence,Matthew L Ginsberg,,67,10
+56,Bayesian Data Analysis,Andrew Gelman,Chapman & Hall,65,60
+57,Evaluating Learning Algorithms: A Classification Perspective,Nathalie Japkowicz,Cambridge University Press,65,4
+58,Introductory Lectures on Convex Optimization: A Basic Course,Iu E Nesterov,,64,15
+59,The Nature of Statistical Learning Theory,Vladimir Naumovich Vapnik,Springer Publishing,64,8
+60,Paradigms of Artificial Intelligence Programming: Case Studies in Common Lisp: Case Studies in Common Lisp,Peter Norvig,,64,6
+61,Elements of Information Theory,M Thomas,,63,82
+62,Artificial Intelligence: A Guide to Intelligent Systems,Michael Negnevitsky,Pearson / Addison Wesley,63,32
+63,Artificial Intelligence: Foundations of Computational Agents,"David Poole, Alan K Mackworth",Cambridge University Press,63,24
+64,Data Mining Introductory and Advanced Topics,Margaret H Dunham,Pearson / Merrill Prentice Hall,61,14
+65,"Networks, Crowds, and Markets: Reasoning About a Highly Connected World","David Easley, Jon Kleinberg",Cambridge University Press,60,81
+66,Logical Foundations of Artificial Intelligence,Michael R Genesereth,,59,9
+67,Artificial Intelligence: Theory and Practice,Thomas L Dean,,59,6
+68,Elements of Machine Learning,Pat Langley,Elsevier / Morgan Kaufmann Publishers,59,4
+69,Programming Perl,Larry Wall,O'Reilly Media,57,21
+70,Natural Language Processing With Python,Steven Bird,O'Reilly Media,56,39
+71,Common Lisp: The Language,Guy L Steele,Digital Press,55,8
+72,Machine Learning in Action,Peter Harrington,,55,6
+73,"Fundamentals of Machine Learning for Predictive Data Analytics: Algorithms, Worked Examples, and Case Studies","John D Kelleher, Brian Mac Namee, Aoife DArcy",MIT Press,54,7
+74,ANSI Common Lisp,Paul Graham,,52,14
+75,Introduction to Probability,"Dimitri Bertsekas, Yannis Nikolaos Tsitsiklis",Athena Scientific,51,44
+76,"Hands-on Machine Learning With Scikit-Learn and TensorFlow: Concepts, Tools, and Techniques to Build Intelligent Systems: Concepts, Tools, and Techniques to Build Intelligent Systems",Aurelien Geron,O'Reilly Media,51,10
+77,Introduction to Algorithms,T H Corman,MIT Press,49,100
+78,Learning Python,Mark Lutz,O'Reilly Media,49,65
+79,Ggplot2: Elegant Graphics for Data Analysis,Hadley Wickham,,49,33
+80,Computer Age Statistical Inference,"Bradley Efron, Trevor Hastie",Cambridge University Press,49,21
+81,Mathematics for Machine Learning,"Marc Peter Deisenroth, A Aldo Faisal, Cheng Soon Ong",Cambridge University Press,49,16
+82,Machine Learning With R,Brett Lantz,,49,12
+83,Data Mining and Analysis: Fundamental Concepts and Algorithms,"Mohammed J Zaki, Wagner Meira",Cambridge University Press,48,18
+84,Fundamental Concepts of Bioinformatics,Dan E Krane,Pearson / Benjamin Cummings,47,10
+85,Artificial Intelligence: A New Synthesis,Nils J Nilsson,,46,33
+86,Bioinformatics: A Practical Guide to the Analysis of Genes and Proteins,"Andreas D Baxevanis, B F Francis Ouellette",,46,22
+87,Bioinformatics for Dummies,JeanMichel Claverie,Wiley,46,18
+88,Modern Mathematical Statistics With Applications,Jay L Devore,,45,19
+89,The Grammar of Graphics,Leland Wilkinson,,45,15
+90,Data Manipulation With R,Phil Spector,Springer Publishing,45,13
+91,Statistical Inference,V K Rohatgi,,43,89
+92,Probability and Statistics for Engineers and Scientists,Ronald E Walpole,,43,51
+93,Probability and Computing: An Introduction to Randomized Algorithms and Probabilistic Analysis,"Michael Mitzenmacher, Eli Upfal",Cambridge University Press,43,43
+94,Introduction to Artificial Intelligence,Wolfgang Ertel,,43,9
+95,Artificial Cognitive Systems: A Primer,David Vernon,MIT Press,41,3
+96,A Semantic Web Primer,G Antoniou,MIT Press,39,28
+97,The Elements of Artificial Intelligence Using Common LISP,S Tanimoto,Computer Science,39,3
+98,"Decision, Estimation, and Classification: An Introduction to Pattern Recognition and Related Topics",C W Therrien,Wiley,38,4
+99,Bioinformatics Technologies,YiPing Phoebe Chen,Springer Publishing,38,2
+100,"Image Processing, Analysis, and Machine Vision",Milan Sonka,,37,61
